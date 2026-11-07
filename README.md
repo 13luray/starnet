@@ -5,12 +5,12 @@
 **A living pixel-art station where real AI agents do real work.**
 
 [![Download](https://img.shields.io/github/v/release/androoAGI/starnet-releases?label=download&color=f5a623)](https://github.com/androoAGI/starnet-releases/releases/latest)
-[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-4a90d9)](INSTALL.md)
+[![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-4a90d9)][def]
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 [![Local-first](https://img.shields.io/badge/local--first-your%20machine%2C%20your%20data-8250df)](PRIVACY.md)
 
 [Download](https://github.com/androoAGI/starnet-releases/releases/latest) ·
-[Install guide](INSTALL.md) ·
+[Install guide][def] ·
 [Run from source](#run-from-source) ·
 [Docs](docs/INDEX.md) ·
 [Contributing](CONTRIBUTING.md)
@@ -75,7 +75,7 @@ The public release train supports Windows and macOS. It refuses to stage a relea
 Windows installer passes Authenticode and timestamp verification, both Mac builds pass
 Developer ID checks and Apple notarization, and every updater artifact has a valid updater
 signature. Those are pipeline requirements, not proof that a particular downloaded or installed
-copy was tested on your machine; [INSTALL.md](INSTALL.md) explains what to verify and when to stop.
+copy was tested on your machine; [INSTALL.md][def] explains what to verify and when to stop.
 Linux packages are internal build artifacts only and are not a supported public release target.
 
 > **Early release:** Windows is the most-tested desktop target. macOS has less real-world
@@ -202,3 +202,6 @@ implication.
 MIT means you may fork, modify, and redistribute the code, including commercially. What you
 may not do is ship it as StarNet: forks and derivatives must use their own name, logo, and
 artwork, and must not present themselves as this project or as endorsed by it.
+
+
+[def]: INSTALL.md
